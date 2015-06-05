@@ -151,6 +151,9 @@ I have also provided the debug plugin integration with JRenderer but instead of 
 * Now the renderer just generates a new instance of the renderer for each call. I have tried to create a single cached instance of the renderer but that will force us to reset the renderer before/after each use to avoid to inherit previous renderer settings & data
 * What is the best way to allow devs to connect their own renderers? Can we use DI for that for example?
 * JRenderer main class can be directly removed if we go the containers way in the application.
+* Would be better to connect the current framework renderer and work on improving it?
+    * Can the framework package break B/C ?
+    * Can we use namespaces for this?
 * Is adapters the best way to integrate renderers?
 * Is JProfile something to use in the `JRendererStats` class?
 
